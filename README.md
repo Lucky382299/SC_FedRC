@@ -2,10 +2,10 @@
 
 Code and results for the paper
 
-> L. K. Lonkar, O. P. Ghorsade, M. S. Hule, P. R. Pawar, V. B. Kale, and B. Malarkodi, "Federated Self-Correction of Sensor Faults for Early Deterioration Warning: A Multi-Hospital Evaluation and a Test Against Reference-Verified Faults," submitted for publication.
+> L. K. Lonkar and B. Malarkodi, "Federated Self-Correction of Sensor Faults for Early Deterioration Warning: A Multi-Hospital Evaluation and a Test Against Reference-Verified Faults," submitted for publication.
 
 **Manuscript ID:** [Manuscript ID]  
-**Authors:** Laxman Kisan Lonkar (corresponding author, 408324003@nitt.edu) and B. Malarkodi (National Institute of Technology Tiruchirappalli), Onkar Pundlik Ghorsade, Mangesh Sakharam Hule, Pooja Ramsing Pawar and Vishal Baburao Kale (Government Polytechnic Washim), India.
+**Authors:** Laxman Kisan Lonkar (corresponding author, 408324003@nitt.edu) and B. Malarkodi (National Institute of Technology Tiruchirappalli)
 
 ## What SC-FedRC does
 
@@ -95,7 +95,7 @@ Tested with Python 3.11, NumPy 2.5.3, pandas 3.0.5, SciPy 1.18.1, scikit-learn 1
 
 ```
 @article{lonkar_scfedrc,
-  author  = {Laxman Kisan Lonkar and Onkar Pundlik Ghorsade and Mangesh Sakharam Hule and Pooja Ramsing Pawar and Vishal Baburao Kale and B. Malarkodi},
+  author  = {Laxman Kisan Lonkar and B. Malarkodi},
   title   = {Federated Self-Correction of Sensor Faults for Early Deterioration Warning: A Multi-Hospital Evaluation and a Test Against Reference-Verified Faults},
   note    = {Submitted}
 }
