@@ -1,0 +1,83 @@
+{
+ "hours": 9357,
+ "cal_hours": 720,
+ "client_train_windows": [
+  1351,
+  1350,
+  1350,
+  1350
+ ],
+ "eval_windows": 2548,
+ "labelled_eval": 6047,
+ "fault_prevalence_eval": 0.390441541260129,
+ "fault_prevalence_by_block": [
+  0.12293328146275044,
+  0.2870869463323178,
+  0.5125792595622827,
+  0.44313988594431397
+ ],
+ "block_ranges": [
+  [
+   "2004-04-09",
+   "2004-07-08"
+  ],
+  [
+   "2004-07-08",
+   "2004-10-06"
+  ],
+  [
+   "2004-10-06",
+   "2005-01-04"
+  ],
+  [
+   "2005-01-04",
+   "2005-04-04"
+  ]
+ ],
+ "calib_resid_scale": {
+  "PT08.S1(CO)": 0.3748993514629117,
+  "PT08.S3(NOx)": 27.443295181747892,
+  "PT08.S4(NO2)": 15.82633711588073
+ }
+}
+seed 0 SC-FedRC                     AUROC=0.523 AUPRC=0.422 F1=0.127 MAEcal 0.717->0.729 (13s)
+seed 0 SC-FedRC temporal view only  AUROC=0.512 AUPRC=0.404 F1=0.041 MAEcal 0.717->0.725 (6s)
+seed 0 SC-FedRC local thresholds    AUROC=0.543 AUPRC=0.431 F1=0.125 MAEcal 0.717->0.732 (12s)
+seed 0 Centralized two-view         AUROC=0.478 AUPRC=0.385 F1=0.085 MAEcal 0.717->0.724 (7s)
+seed 1 SC-FedRC                     AUROC=0.540 AUPRC=0.438 F1=0.119 MAEcal 0.717->0.723 (12s)
+seed 1 SC-FedRC temporal view only  AUROC=0.508 AUPRC=0.402 F1=0.040 MAEcal 0.717->0.725 (6s)
+seed 1 SC-FedRC local thresholds    AUROC=0.601 AUPRC=0.499 F1=0.156 MAEcal 0.717->0.719 (12s)
+seed 1 Centralized two-view         AUROC=0.535 AUPRC=0.426 F1=0.085 MAEcal 0.717->0.717 (7s)
+seed 2 SC-FedRC                     AUROC=0.531 AUPRC=0.420 F1=0.151 MAEcal 0.717->0.725 (12s)
+seed 2 SC-FedRC temporal view only  AUROC=0.510 AUPRC=0.402 F1=0.041 MAEcal 0.717->0.725 (6s)
+seed 2 SC-FedRC local thresholds    AUROC=0.569 AUPRC=0.440 F1=0.113 MAEcal 0.717->0.722 (12s)
+seed 2 Centralized two-view         AUROC=0.527 AUPRC=0.409 F1=0.060 MAEcal 0.717->0.719 (7s)
+seed 3 SC-FedRC                     AUROC=0.483 AUPRC=0.387 F1=0.122 MAEcal 0.717->0.734 (13s)
+seed 3 SC-FedRC temporal view only  AUROC=0.508 AUPRC=0.401 F1=0.039 MAEcal 0.717->0.725 (6s)
+seed 3 SC-FedRC local thresholds    AUROC=0.527 AUPRC=0.421 F1=0.152 MAEcal 0.717->0.721 (12s)
+seed 3 Centralized two-view         AUROC=0.527 AUPRC=0.413 F1=0.077 MAEcal 0.717->0.717 (6s)
+seed 4 SC-FedRC                     AUROC=0.552 AUPRC=0.436 F1=0.128 MAEcal 0.717->0.716 (11s)
+seed 4 SC-FedRC temporal view only  AUROC=0.505 AUPRC=0.399 F1=0.040 MAEcal 0.717->0.725 (6s)
+seed 4 SC-FedRC local thresholds    AUROC=0.592 AUPRC=0.481 F1=0.138 MAEcal 0.717->0.723 (13s)
+seed 4 Centralized two-view         AUROC=0.518 AUPRC=0.410 F1=0.082 MAEcal 0.717->0.721 (7s)
+seed 5 SC-FedRC                     AUROC=0.465 AUPRC=0.378 F1=0.091 MAEcal 0.717->0.727 (12s)
+seed 5 SC-FedRC temporal view only  AUROC=0.508 AUPRC=0.402 F1=0.040 MAEcal 0.717->0.725 (6s)
+seed 5 SC-FedRC local thresholds    AUROC=0.553 AUPRC=0.429 F1=0.128 MAEcal 0.717->0.725 (13s)
+seed 5 Centralized two-view         AUROC=0.562 AUPRC=0.445 F1=0.090 MAEcal 0.717->0.719 (7s)
+seed 6 SC-FedRC                     AUROC=0.461 AUPRC=0.376 F1=0.118 MAEcal 0.717->0.723 (12s)
+seed 6 SC-FedRC temporal view only  AUROC=0.508 AUPRC=0.401 F1=0.039 MAEcal 0.717->0.725 (6s)
+seed 6 SC-FedRC local thresholds    AUROC=0.559 AUPRC=0.446 F1=0.137 MAEcal 0.717->0.715 (13s)
+seed 6 Centralized two-view         AUROC=0.543 AUPRC=0.421 F1=0.102 MAEcal 0.717->0.723 (7s)
+seed 7 SC-FedRC                     AUROC=0.537 AUPRC=0.419 F1=0.107 MAEcal 0.717->0.724 (12s)
+seed 7 SC-FedRC temporal view only  AUROC=0.506 AUPRC=0.400 F1=0.040 MAEcal 0.717->0.725 (6s)
+seed 7 SC-FedRC local thresholds    AUROC=0.561 AUPRC=0.440 F1=0.106 MAEcal 0.717->0.726 (13s)
+seed 7 Centralized two-view         AUROC=0.464 AUPRC=0.382 F1=0.087 MAEcal 0.717->0.724 (8s)
+seed 8 SC-FedRC                     AUROC=0.548 AUPRC=0.435 F1=0.114 MAEcal 0.717->0.720 (13s)
+seed 8 SC-FedRC temporal view only  AUROC=0.504 AUPRC=0.399 F1=0.040 MAEcal 0.717->0.725 (6s)
+seed 8 SC-FedRC local thresholds    AUROC=0.613 AUPRC=0.502 F1=0.164 MAEcal 0.717->0.712 (11s)
+seed 8 Centralized two-view         AUROC=0.475 AUPRC=0.381 F1=0.090 MAEcal 0.717->0.726 (7s)
+seed 9 SC-FedRC                     AUROC=0.534 AUPRC=0.422 F1=0.103 MAEcal 0.717->0.719 (13s)
+seed 9 SC-FedRC temporal view only  AUROC=0.511 AUPRC=0.403 F1=0.039 MAEcal 0.717->0.725 (6s)
+seed 9 SC-FedRC local thresholds    AUROC=0.596 AUPRC=0.488 F1=0.145 MAEcal 0.717->0.711 (12s)
+seed 9 Centralized two-view         AUROC=0.464 AUPRC=0.380 F1=0.080 MAEcal 0.717->0.724 (7s)
+done in 6.3 min

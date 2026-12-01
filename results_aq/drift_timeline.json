@@ -1,0 +1,86 @@
+[
+ {
+  "month": "2004-03",
+  "prevalence": 0.020435967302452316,
+  "rel_mae_static": 0.303795172969581,
+  "calibration": true
+ },
+ {
+  "month": "2004-04",
+  "prevalence": 0.025936599423631124,
+  "rel_mae_static": 0.3358813284235789,
+  "calibration": false
+ },
+ {
+  "month": "2004-05",
+  "prevalence": 0.06096196868008948,
+  "rel_mae_static": 0.45720296800476795,
+  "calibration": false
+ },
+ {
+  "month": "2004-06",
+  "prevalence": 0.21069868995633187,
+  "rel_mae_static": 0.6594301742553406,
+  "calibration": false
+ },
+ {
+  "month": "2004-07",
+  "prevalence": 0.17281455280444669,
+  "rel_mae_static": 0.6647801277375922,
+  "calibration": false
+ },
+ {
+  "month": "2004-08",
+  "prevalence": 0.2651685393258427,
+  "rel_mae_static": 1.1578294458380418,
+  "calibration": false
+ },
+ {
+  "month": "2004-09",
+  "prevalence": 0.43243243243243246,
+  "rel_mae_static": 0.7850196571248493,
+  "calibration": false
+ },
+ {
+  "month": "2004-10",
+  "prevalence": 0.4063573883161512,
+  "rel_mae_static": 0.7129424996836847,
+  "calibration": false
+ },
+ {
+  "month": "2004-11",
+  "prevalence": 0.5323308270676692,
+  "rel_mae_static": 0.7782141114379367,
+  "calibration": false
+ },
+ {
+  "month": "2004-12",
+  "prevalence": 0.5614778921865536,
+  "rel_mae_static": 0.9105615112299503,
+  "calibration": false
+ },
+ {
+  "month": "2005-01",
+  "prevalence": 0.47340980187695514,
+  "rel_mae_static": 0.9109058055250806,
+  "calibration": false
+ },
+ {
+  "month": "2005-02",
+  "prevalence": 0.43511008111239863,
+  "rel_mae_static": 0.9292841532234316,
+  "calibration": false
+ },
+ {
+  "month": "2005-03",
+  "prevalence": 0.438957475994513,
+  "rel_mae_static": 0.8847898567779945,
+  "calibration": false
+ },
+ {
+  "month": "2005-04",
+  "prevalence": 0.3166023166023166,
+  "rel_mae_static": 0.9374145155457967,
+  "calibration": false
+ }
+]

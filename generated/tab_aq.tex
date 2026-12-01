@@ -1,0 +1,21 @@
+% AUTO-GENERATED
+\begin{table*}[t]
+\centering
+\caption{Detection of reference-verified faults (UCI Air Quality).}
+\label{tab:aq}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Detector & AUROC & AUPRC & F1 & Cal.~MAE & $p$ \\
+\midrule
+Persistence & 0.512$_{\pm0.000}$ & 0.403$_{\pm0.000}$ & 0.052$_{\pm0.000}$ & -- & 1.000 \\
+Hampel filter & 0.533$_{\pm0.000}$ & 0.433$_{\pm0.000}$ & 0.054$_{\pm0.000}$ & 0.731$_{\pm0.000}$ & 1.000 \\
+HC-FL counterpart deviation & 0.559$_{\pm0.000}$ & 0.452$_{\pm0.000}$ & 0.082$_{\pm0.000}$ & -- & 0.012 \\
+SC-FedRC (temporal view only) & 0.508$_{\pm0.003}$ & 0.401$_{\pm0.002}$ & 0.040$_{\pm0.001}$ & 0.725$_{\pm0.000}$ & 1.000 \\
+Centralized two-view & 0.509$_{\pm0.036}$ & 0.405$_{\pm0.022}$ & 0.084$_{\pm0.011}$ & 0.721$_{\pm0.003}$ & 1.000 \\
+SC-FedRC with local thresholds & \textbf{0.571$_{\pm0.028}$} & 0.458$_{\pm0.031}$ & 0.136$_{\pm0.019}$ & 0.721$_{\pm0.006}$ & 0.012 \\
+\textbf{SC-FedRC} & 0.517$_{\pm0.034}$ & 0.413$_{\pm0.024}$ & 0.118$_{\pm0.016}$ & 0.724$_{\pm0.005}$ & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}

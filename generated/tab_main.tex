@@ -1,0 +1,22 @@
+% AUTO-GENERATED
+\begin{table*}[t]
+\centering
+\caption{Deterioration-onset prediction on the internal and external tests.}
+\label{tab:main}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc|cc@{}}
+\toprule
+& \multicolumn{5}{c|}{Internal (eICU)} & \multicolumn{2}{c}{External (MIMIC-IV)} \\
+Method & AUROC & AUPRC & F1 & Recall & $p$ & AUROC & AUPRC \\
+\midrule
+NEWS2 rule & 0.642$_{\pm0.020}$ & 0.406$_{\pm0.018}$ & 0.478$_{\pm0.017}$ & 0.693$_{\pm0.087}$ & 0.012 & 0.613$_{\pm0.007}$ & 0.538$_{\pm0.010}$ \\
+NEWS2 rule on SC-cleaned data & 0.643$_{\pm0.028}$ & 0.426$_{\pm0.029}$ & \textbf{0.480$_{\pm0.023}$} & 0.679$_{\pm0.091}$ & 0.387 & 0.613$_{\pm0.010}$ & 0.546$_{\pm0.016}$ \\
+FedAvg & 0.657$_{\pm0.019}$ & 0.452$_{\pm0.017}$ & 0.476$_{\pm0.018}$ & 0.723$_{\pm0.159}$ & 0.020 & \textbf{0.652$_{\pm0.013}$} & \textbf{0.569$_{\pm0.016}$} \\
+FedProx & \textbf{0.658$_{\pm0.020}$} & \textbf{0.453$_{\pm0.019}$} & 0.470$_{\pm0.023}$ & 0.702$_{\pm0.203}$ & 0.039 & 0.648$_{\pm0.014}$ & 0.565$_{\pm0.016}$ \\
+FedAvg + Hampel & 0.648$_{\pm0.021}$ & 0.444$_{\pm0.020}$ & 0.473$_{\pm0.020}$ & 0.698$_{\pm0.153}$ & 0.193 & 0.620$_{\pm0.017}$ & 0.547$_{\pm0.018}$ \\
+HC-FL & 0.645$_{\pm0.012}$ & 0.432$_{\pm0.014}$ & 0.478$_{\pm0.020}$ & \textbf{0.756$_{\pm0.146}$} & 1.000 & 0.599$_{\pm0.015}$ & 0.516$_{\pm0.015}$ \\
+\textbf{SC-FedRC (ours)} & 0.644$_{\pm0.019}$ & 0.432$_{\pm0.021}$ & 0.470$_{\pm0.015}$ & 0.710$_{\pm0.146}$ & -- & 0.640$_{\pm0.014}$ & 0.554$_{\pm0.019}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
